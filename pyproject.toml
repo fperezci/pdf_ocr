@@ -1,0 +1,33 @@
+[project]
+name = "pdf-ocr"
+version = "0.1.0"
+description = "Diagnostico y deteccion automatica de documentos PDF candidatos a OCR"
+requires-python = ">=3.14"
+dependencies = [
+    "pypdf==7.3.1"
+]
+
+[project.optional-dependencies]
+dev = [
+    "reportlab==5.1.3",
+    "pytest==9.2.0",
+    "ruff==0.17.7"
+]
+
+[project.scripts]
+pdf-ocr = "pdf_ocr.main:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

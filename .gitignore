@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Testing y calidad
+.pytest_cache/
+.ruff_cache/
+
+# Seguridad
+.env
+
+# Archivos PDF
+samples/input/*
+samples/output/*
+
+# IDE
+.vscode/
+
+.venv*/
